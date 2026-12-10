@@ -1,5 +1,4 @@
-# Hany Hosny
-
+# DevOps Engineering Portfolio
 I work on infrastructure automation, containerized application deployment, and monitoring. The repositories below document the scope and validation of individual labs.
 
 - [VProfile: Docker deployment and monitoring](https://github.com/Hany-Hosny/vprofile-docker-observability)
